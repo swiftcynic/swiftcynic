@@ -50,17 +50,14 @@ Hello there, Dhruv Salot here!
 </p>
 
 <!-- TechStack -->
-```swift
-dhruv: [info:attr]  = [
-    askMeAbout   : ["Artificial Intelligence", "Deep Learning", "Swift", "Python"],
-    technologies : [
-        iphoneDev    : ["SwiftUI","UIKit"],
-        database     : ["Firebase","CoreData"],
-        mlDev        : ["PyTorch", "Tensorflow", "Spacy", "CreateML", "CoreML"]
-        uiTools      : ["Sketch", "Figma"]
-        appleOnlyMisc: ["MapKit", "ARKit"]
-        misc         : ["Git", "Numpy", "Pandas", "Dask"]
+```python
+dhruv = {
+    "askMeAbout"   : ["Data Engineering", "Deep Learning", "Python"],
+    "technologies" : [
+        "devToolkit" : ["Python", "R", "Java", "SQL", "C#"],
+        "mlToolkit"  : ["PyTorch", "Tensorflow", "Spacy", "scikit-learn", "XGboost", "NumPy", "Pandas", "Unity ML-Agents"]
+        "cloudAndData": ["Kafka", "Hadoop", "Docker", "PySpark", "Snowflake", "AWS"]
+        "dataVis"         : ["Streamlit", "PowerBI", "Tableau", "Matplotlib", "Seaborn", "ggplot2"]
     ],
-    appArchitecture: ["Model-View-Controller", "Model-View-ViewModel"]
-]
+}
 ```
