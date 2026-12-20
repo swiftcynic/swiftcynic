@@ -1,63 +1,64 @@
-
-
-
-
-<p align="center"><img src="hello-cover.png" width="70%" alt="Start-Banner"/></p>
-
-<!-- Say Hello -->
-<h2 align="center">
-Hello there, Dhruv Salot here!
-<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-</h3>
-
-<!-- Typing SVG -->
+<!-- Hero: white band, brand-red lead phrase, DM Mono eyebrow -->
 <p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Menlo&pause=1000&color=06F720&background=000000&center=true&vCenter=true&width=435&lines=AI+Developer;Machine+Learning+Engineer;Data+Science+Engineer;2%2B+Years+Of+Development+Experience" alt="Typing SVG" /></a>
+  <img src="assets/hero.svg" width="100%" alt="Hello there, Dhruv Salot here. AI developer and machine learning engineer with 2+ years of development experience."/>
 </p>
 
-<!-- Social icons section -->
+<!-- Typing strip: deep navy band, coral DM Mono -->
 <p align="center">
-  <a href="https://twitter.com/DhruvSalot023">
-  <img width="32px" alt="Twitter" title="Twitter" src="https://img.icons8.com/fluency/48/null/twitter.png"/>
+  <a href="https://git.io/typing-svg">
+    <img width="100%" alt="AI Developer, Machine Learning Engineer, Data Science Engineer, 2+ years of development experience" src="https://readme-typing-svg.demolab.com?font=DM+Mono&size=20&pause=1000&color=FF5F46&background=0B2026&center=true&vCenter=true&width=1280&height=64&lines=AI+DEVELOPER;MACHINE+LEARNING+ENGINEER;DATA+SCIENCE+ENGINEER;2%2B+YEARS+OF+DEVELOPMENT+EXPERIENCE"/>
   </a>
-  &#8287;&#8287;&#8287;&#8287;&#8287;
-  <a href="https://www.linkedin.com/in/swiftcynic/">
-  <img width="32px" alt="Linkedin" title="LinkedIn" src="https://img.icons8.com/color/48/null/linkedin-circled--v4.png"/>
-  </a>
-  &#8287;&#8287;&#8287;&#8287;&#8287;
-  <a href="https://stackoverflow.com/users/21066683/swiftcynic">
-  <img width="32px" alt="Stackoverflow" title="Stackoverflow" src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/24/null/external-stack-overflow-is-a-question-and-answer-site-for-professional-logo-color-tal-revivo.png"/>
-  </a>
-  &#8287;&#8287;&#8287;&#8287;&#8287;
-  <a href="https://www.instagram.com/dhruvsalot/">
-  <img width="32px" alt="Instagram" title="Instagram" src="https://img.icons8.com/fluency/48/null/instagram-new.png"/>
-  </a>
-  &#8287;&#8287;&#8287;&#8287;&#8287;
 </p>
 
-
-<!-- View counter - https://github.com/DenverCoder1/Simple-View-Counter -->
+<!-- Proof row: square badges, one red action (Follow), navy for the rest -->
 <p align="center">
   <a href="https://github.com/swiftcynic?tab=followers">
-    <img alt="followers" title="Follow me on Github" src="https://custom-icon-badges.demolab.com/github/followers/swiftcynic?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=person-add&label=Follow&logoColor=white"/>
+    <img alt="Follow on GitHub" title="Follow me on GitHub" src="https://img.shields.io/github/followers/swiftcynic?style=for-the-badge&label=FOLLOW&logo=github&logoColor=white&color=EB1600&labelColor=EB1600"/>
   </a>
   <a href="https://github.com/swiftcynic?tab=repositories&sort=stargazers">
-    <img alt="total stars" title="Total stars on GitHub" src="https://custom-icon-badges.demolab.com/github/stars/swiftcynic?color=55960c&style=for-the-badge&labelColor=488207&logo=star"/>
+    <img alt="Total stars" title="Total stars on GitHub" src="https://custom-icon-badges.demolab.com/github/stars/swiftcynic?style=for-the-badge&logo=star&logoColor=white&label=STARS&color=1B3139&labelColor=1B3139"/>
   </a>
-  <a href="https://komarev.com/ghpvc/?username=swiftcynic&color=blueviolet&style=for-the-badge&label=VISITORS">
-    <img alt="views" title="GitHub profile views" src="https://komarev.com/ghpvc/?username=swiftcynic&color=blueviolet&style=for-the-badge&label=VISITORS"/>
-  </a>
+  <img alt="Profile views" title="GitHub profile views" src="https://komarev.com/ghpvc/?username=swiftcynic&style=for-the-badge&label=PROFILE+VIEWS&color=1b3139"/>
 </p>
 
-<!-- TechStack -->
+<br/>
+
+<!-- Section: Technologies -->
+<p align="center">
+  <img src="assets/section-toolkit.svg" width="100%" alt="Technologies: the toolkit I reach for"/>
+</p>
+
 ```python
 dhruv = {
-    "askMeAbout"   : ["Data Engineering", "Deep Learning", "Python"],
-    "technologies" : [
-        "devToolkit" : ["Python", "R", "Java", "SQL", "C#"],
-        "mlToolkit"  : ["PyTorch", "Tensorflow", "Spacy", "scikit-learn", "XGboost", "NumPy", "Pandas", "Unity ML-Agents"]
-        "cloudAndData": ["Kafka", "Hadoop", "Docker", "PySpark", "Snowflake", "AWS"]
-        "dataVis"         : ["Streamlit", "PowerBI", "Tableau", "Matplotlib", "Seaborn", "ggplot2"]
-    ],
+    "askMeAbout": ["Data Engineering", "Deep Learning", "Python"],
+    "technologies": {
+        "devToolkit":   ["Python", "R", "Java", "SQL", "C#"],
+        "mlToolkit":    ["PyTorch", "TensorFlow", "spaCy", "scikit-learn", "XGBoost",
+                         "NumPy", "Pandas", "Unity ML-Agents"],
+        "cloudAndData": ["Kafka", "Hadoop", "Docker", "PySpark", "Snowflake", "AWS"],
+        "dataVis":      ["Streamlit", "Power BI", "Tableau", "Matplotlib", "Seaborn", "ggplot2"],
+    },
 }
 ```
+
+<br/>
+
+<!-- Closing panel: ink band, centred title, then square social buttons -->
+<p align="center">
+  <img src="assets/cta.svg" width="100%" alt="Get in touch: let's build with data and AI"/>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/swiftcynic/">
+    <img alt="Connect on LinkedIn" title="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-EB1600?style=for-the-badge&labelColor=EB1600"/>
+  </a>
+  <a href="https://x.com/DhruvSalot023">
+    <img alt="X (Twitter)" title="X (Twitter)" src="https://img.shields.io/badge/X-Follow-1B3139?style=for-the-badge&logo=x&logoColor=white&labelColor=1B3139"/>
+  </a>
+  <a href="https://stackoverflow.com/users/21066683/swiftcynic">
+    <img alt="Stack Overflow" title="Stack Overflow" src="https://img.shields.io/badge/Stack_Overflow-Profile-1B3139?style=for-the-badge&logo=stackoverflow&logoColor=white&labelColor=1B3139"/>
+  </a>
+  <a href="https://www.instagram.com/dhruvsalot/">
+    <img alt="Instagram" title="Instagram" src="https://img.shields.io/badge/Instagram-Follow-1B3139?style=for-the-badge&logo=instagram&logoColor=white&labelColor=1B3139"/>
+  </a>
+</p>
